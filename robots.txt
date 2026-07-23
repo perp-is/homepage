@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://perp-is.com/sitemap.xml
